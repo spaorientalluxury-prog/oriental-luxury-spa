@@ -5,6 +5,7 @@
 
 import { useState } from 'react';
 import { ArrowRight, Menu, X, Sparkles, Leaf, Flower2, Clock, MapPin, Phone } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const treatments = [
   {
@@ -199,6 +200,7 @@ export default function App() {
           </div>
         </div>
       )}
+      <SpeedInsights />
     </div>
   );
 }
